@@ -1,0 +1,5 @@
+O trecho de código abaixo está gerando um erro de fora dos limites da lista. Corrija e retorne o código funcionando corretamente
+
+lista = ["Ana", "Bruno", "Carlos"]
+for i de 0 até lista.tamanho:
+  imprimir(lista[i])
